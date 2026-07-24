@@ -14,7 +14,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -29,7 +29,7 @@
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
-                        heading: ['Poppins', 'sans-serif'],
+                        heading: ['"Playfair Display"', 'serif'],
                         arabic: ['"Scheherazade New"', 'serif'],
                     },
                     boxShadow: {
@@ -164,12 +164,12 @@
     <main id="main-container" class="relative z-10 flex-grow flex flex-col items-center justify-center w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 min-h-screen">
         
         <!-- Header Section -->
-        <header class="text-center w-full max-w-3xl mx-auto mb-10 reveal">
-            <h3 class="font-arabic text-3xl md:text-5xl text-gold mb-4 font-normal" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h3>
-            <h2 class="text-sm md:text-base font-sans tracking-[0.2em] text-cream/80 uppercase mb-2">Menyambut Datangnya</h2>
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-dark mb-4 drop-shadow-sm">Maulid Nabi Muhammad ﷺ</h1>
-            <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-4"></div>
-            <p class="text-lg md:text-xl font-sans font-medium text-cream/90">Balai Pengajian Najmushshaghir</p>
+        <header class="text-center w-full max-w-4xl mx-auto mb-10 reveal">
+            <h3 class="font-arabic text-4xl md:text-5xl lg:text-6xl text-gold mb-6 font-normal drop-shadow-md" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h3>
+            <h2 class="text-sm md:text-base font-sans tracking-[0.3em] text-gold-light/90 uppercase mb-3 font-medium">Menyambut Datangnya</h2>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-dark mb-6 drop-shadow-lg leading-tight py-2">Maulid Nabi Muhammad ﷺ</h1>
+            <div class="h-[1px] w-32 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-6"></div>
+            <p class="text-xl md:text-2xl font-heading font-medium tracking-wide text-cream/90">Balai Pengajian Najmushshaghir</p>
         </header>
 
         <!-- Active Countdown State -->
@@ -234,8 +234,8 @@
                 <div class="w-12 h-12 mx-auto bg-gold/10 rounded-full flex items-center justify-center mb-4 text-gold">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                 </div>
-                <h4 class="font-heading font-semibold text-gold mb-1">Lokasi</h4>
-                <p class="font-sans text-sm text-cream/80">Kecamatan Paya Bakong<br>Kabupaten Aceh Utara</p>
+                <h4 class="font-heading font-bold text-gold mb-2 tracking-wide uppercase text-sm">Lokasi</h4>
+                <p class="font-heading text-base text-cream/90 leading-relaxed">Kecamatan Paya Bakong<br>Kabupaten Aceh Utara</p>
             </div>
             
             <!-- Pimpinan -->
@@ -243,8 +243,8 @@
                 <div class="w-12 h-12 mx-auto bg-gold/10 rounded-full flex items-center justify-center mb-4 text-gold">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
                 </div>
-                <h4 class="font-heading font-semibold text-gold mb-1">Pimpinan</h4>
-                <p class="font-sans text-sm text-cream/80">Tgk. Sulaiman Ibrahim<br>(Ayah Peudada)</p>
+                <h4 class="font-heading font-bold text-gold mb-2 tracking-wide uppercase text-sm">Pimpinan</h4>
+                <p class="font-heading text-base text-cream/90 leading-relaxed">Tgk. Sulaiman Ibrahim<br>(Ayah Peudada)</p>
             </div>
 
             <!-- Ketua -->
@@ -252,8 +252,8 @@
                 <div class="w-12 h-12 mx-auto bg-gold/10 rounded-full flex items-center justify-center mb-4 text-gold">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                 </div>
-                <h4 class="font-heading font-semibold text-gold mb-1">Ketua</h4>
-                <p class="font-sans text-sm text-cream/80">Tgk. Anwar S.H.</p>
+                <h4 class="font-heading font-bold text-gold mb-2 tracking-wide uppercase text-sm">Ketua</h4>
+                <p class="font-heading text-base text-cream/90 leading-relaxed">Tgk. Anwar S.H.</p>
             </div>
 
             <!-- Developer -->
@@ -261,8 +261,8 @@
                 <div class="w-12 h-12 mx-auto bg-gold/10 rounded-full flex items-center justify-center mb-4 text-gold">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                 </div>
-                <h4 class="font-heading font-semibold text-gold mb-1">Developer</h4>
-                <p class="font-sans text-sm text-cream/80">Muhammad Hafiz</p>
+                <h4 class="font-heading font-bold text-gold mb-2 tracking-wide uppercase text-sm">Developer</h4>
+                <p class="font-heading text-base text-cream/90 leading-relaxed">Muhammad Hafiz</p>
             </div>
         </section>
     </main>
@@ -291,8 +291,6 @@
             let isAudioEnabled = false;
             let hasCompleted = false;
             let audioCtx = null;
-            let ambientOscillators = [];
-            let tickGain = null;
 
             // DOM Elements
             const elDays = document.getElementById('days');
@@ -313,59 +311,6 @@
                 if (audioCtx) return;
                 const AudioContext = window.AudioContext || window.webkitAudioContext;
                 audioCtx = new AudioContext();
-                
-                // Master Gain
-                const masterGain = audioCtx.createGain();
-                masterGain.gain.value = 0.3; // Base volume 30%
-                masterGain.connect(audioCtx.destination);
-
-                // Setup Ambient Pad (Soft Islamic feel)
-                const frequencies = [196.00, 246.94, 293.66, 392.00]; // G minor pentatonic feel
-                frequencies.forEach(freq => {
-                    const osc = audioCtx.createOscillator();
-                    const gain = audioCtx.createGain();
-                    
-                    osc.type = 'sine';
-                    osc.frequency.value = freq;
-                    
-                    // LFO for movement
-                    const lfo = audioCtx.createOscillator();
-                    lfo.type = 'sine';
-                    lfo.frequency.value = Math.random() * 0.1; // Very slow
-                    
-                    const lfoGain = audioCtx.createGain();
-                    lfoGain.gain.value = gain.gain.value * 0.5;
-                    
-                    lfo.connect(lfoGain);
-                    lfoGain.connect(gain.gain);
-                    
-                    osc.connect(gain);
-                    gain.connect(masterGain);
-                    
-                    gain.gain.value = 0; // Start silent
-                    
-                    ambientOscillators.push({osc, gain, lfo});
-                });
-            }
-
-            function startAmbient() {
-                if(!audioCtx || !isAudioEnabled || hasCompleted) return;
-                if(audioCtx.state === 'suspended') audioCtx.resume();
-                
-                ambientOscillators.forEach((node, i) => {
-                    if (node.osc.playbackState === undefined || node.osc.playbackState === 0) {
-                        try { node.osc.start(); node.lfo.start(); } catch(e){}
-                    }
-                    // Fade in smoothly
-                    node.gain.gain.setTargetAtTime(0.05 / ambientOscillators.length, audioCtx.currentTime, 2);
-                });
-            }
-
-            function stopAmbient() {
-                if(!audioCtx) return;
-                ambientOscillators.forEach(node => {
-                    node.gain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.5);
-                });
             }
 
             function playTick() {
@@ -376,7 +321,7 @@
                 
                 // Menggunakan gelombang 'square' dengan durasi sangat singkat untuk efek detak jam "tik"
                 osc.type = 'square';
-                osc.frequency.setValueAtTime(1000, audioCtx.currentTime);
+                osc.frequency.setValueAtTime(800, audioCtx.currentTime); // Frekuensi disesuaikan agar tajam tapi empuk
                 osc.frequency.exponentialRampToValueAtTime(10, audioCtx.currentTime + 0.015);
                 
                 gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
@@ -391,7 +336,6 @@
 
             function playCompletionSound() {
                 if(!audioCtx || !isAudioEnabled) return;
-                stopAmbient();
                 
                 // Majestic Chord Swell (representing Takbir/Celebration)
                 const chordFrequencies = [261.63, 329.63, 392.00, 523.25]; // C Major
@@ -425,12 +369,10 @@
                     iconPlay.classList.remove('hidden');
                     audioToggleBtn.classList.add('bg-gold/20');
                     initAudio();
-                    if(!hasCompleted) startAmbient();
                 } else {
                     iconPlay.classList.add('hidden');
                     iconMute.classList.remove('hidden');
                     audioToggleBtn.classList.remove('bg-gold/20');
-                    stopAmbient();
                 }
             });
 
